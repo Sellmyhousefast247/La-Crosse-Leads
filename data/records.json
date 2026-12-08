@@ -1,68 +1,11 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "lookback_days": 7,
-  "date_from": "2026-11-30",
-  "date_to": "2026-12-07",
-  "total": 61,
-  "enriched": 14,
+  "date_from": "2026-12-01",
+  "date_to": "2026-12-08",
+  "total": 45,
+  "enriched": 13,
   "records": [
-    {
-      "case_no": "2026CV000605",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Lakeview Loan Servicing, LLC",
-      "dob": "",
-      "caption": "Lakeview Loan Servicing, LLC vs. Andrea I. Shelton, The Estate of Mark A. Crady, Deceased et al",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CV000605&countyNo=32",
-      "case_type": "CV",
-      "lead_type": "Probate",
-      "flags": [
-        "Probate / estate",
-        "Bank plaintiff (likely foreclosure)",
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "property_address": "",
-      "address_source": "",
-      "seller_score": 80
-    },
-    {
-      "case_no": "2026SC001559",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "First Electronic Bank c/o Markoff Law LLC",
-      "dob": "",
-      "caption": "First Electronic Bank c/o Markoff Law LLC vs. Craig Schwemlein",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001559&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "Bank plaintiff (likely foreclosure)",
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 70
-    },
-    {
-      "case_no": "2026SC001558",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "First Electronic Bank c/o Markoff Law LLC",
-      "dob": "",
-      "caption": "First Electronic Bank c/o Markoff Law LLC vs. Paula Schneider",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001558&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "Bank plaintiff (likely foreclosure)",
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 70
-    },
     {
       "case_no": "2026CV000616",
       "filing_date": "2026-12-07",
@@ -210,25 +153,6 @@
       "seller_score": 60
     },
     {
-      "case_no": "2026SC001561",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Capital One, N.A., successor by merger to Discover Bank",
-      "dob": "",
-      "caption": "Capital One, N.A., successor by merger to Discover Bank vs. Anna R Logan",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001561&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "Bank plaintiff (likely foreclosure)"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "property_address": "",
-      "address_source": "",
-      "seller_score": 60
-    },
-    {
       "case_no": "2026PR000206",
       "filing_date": "2026-12-03",
       "county": "La Crosse",
@@ -319,30 +243,38 @@
       "seller_score": 45
     },
     {
-      "case_no": "2026CV000604",
-      "filing_date": "2026-11-30",
+      "case_no": "2026SC001601",
+      "filing_date": "2026-12-08",
       "county": "La Crosse",
       "status": "Open",
-      "name": "Bonsack, Jeffrey A.",
+      "name": "LVNV Funding LLC",
       "dob": "",
-      "caption": "Jeffrey A. Bonsack vs. Jean Hubert,  Earl L. Bonsack, Inc & Bonsack Properties, LLC",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CV000604&countyNo=32",
-      "case_type": "CV",
-      "lead_type": "Civil",
+      "caption": "LVNV Funding LLC vs. Brent R Handtke",
+      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001601&countyNo=32",
+      "case_type": "SC",
+      "lead_type": "Small Claims",
       "flags": [
         "LLC / corporate party"
       ],
       "source": "Wisconsin Circuit Courts (WCCA)",
-      "property_address": "1913 CHEROKEE AVE",
-      "mailing_address": "1913 CHEROKEE AVE",
-      "property_city": "La Crosse",
-      "property_state": "WI",
-      "property_zip": "",
-      "municipality": "City Of La Crosse",
-      "parcel_id": "17-10685-130",
-      "owner_of_record": "BONSACK, JEFFREY A",
-      "address_source": "La Crosse County Public Portal (Catalis)",
-      "seller_score": 45
+      "seller_score": 40
+    },
+    {
+      "case_no": "2026SC001599",
+      "filing_date": "2026-12-08",
+      "county": "La Crosse",
+      "status": "Open",
+      "name": "Schumacher Kish Funeral and Cremation Services Inc",
+      "dob": "",
+      "caption": "Schumacher Kish Funeral and Cremation Services Inc vs. Madonna Copper",
+      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001599&countyNo=32",
+      "case_type": "SC",
+      "lead_type": "Small Claims",
+      "flags": [
+        "LLC / corporate party"
+      ],
+      "source": "Wisconsin Circuit Courts (WCCA)",
+      "seller_score": 40
     },
     {
       "case_no": "2026CV000615",
@@ -355,6 +287,25 @@
       "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CV000615&countyNo=32",
       "case_type": "CV",
       "lead_type": "Civil",
+      "flags": [
+        "LLC / corporate party"
+      ],
+      "source": "Wisconsin Circuit Courts (WCCA)",
+      "property_address": "",
+      "address_source": "",
+      "seller_score": 40
+    },
+    {
+      "case_no": "2026SC001598",
+      "filing_date": "2026-12-07",
+      "county": "La Crosse",
+      "status": "Open",
+      "name": "Midland Credit Management, Inc",
+      "dob": "",
+      "caption": "Midland Credit Management, Inc vs. Robert Danielson",
+      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001598&countyNo=32",
+      "case_type": "SC",
+      "lead_type": "Small Claims",
       "flags": [
         "LLC / corporate party"
       ],
@@ -586,193 +537,28 @@
       "seller_score": 40
     },
     {
-      "case_no": "2026SC001571",
-      "filing_date": "2026-11-30",
+      "case_no": "2026CV000617",
+      "filing_date": "2026-12-08",
       "county": "La Crosse",
       "status": "Open",
-      "name": "Smallwood & Associates, PLLC",
+      "name": "Benson, James D",
       "dob": "",
-      "caption": "Smallwood & Associates, PLLC vs. Wesco Imports, INC",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001571&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "LLC / corporate party"
-      ],
+      "caption": "James D Benson vs. City of La Crosse Municipal Court",
+      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CV000617&countyNo=32",
+      "case_type": "CV",
+      "lead_type": "Civil",
+      "flags": [],
       "source": "Wisconsin Circuit Courts (WCCA)",
-      "property_address": "",
-      "address_source": "",
-      "seller_score": 40
-    },
-    {
-      "case_no": "2026SC001570",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Clean Water Corp of America dba Culligan Water",
-      "dob": "",
-      "caption": "Clean Water Corp of America dba Culligan Water vs. Shawn Nelson",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001570&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 40
-    },
-    {
-      "case_no": "2026SC001569",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Gundersen Lutheran Admin Services Inc",
-      "dob": "",
-      "caption": "Gundersen Lutheran Admin Services Inc vs. Brian Daykin et al",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001569&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 40
-    },
-    {
-      "case_no": "2026SC001568",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Gundersen Lutheran Admin Services Inc",
-      "dob": "",
-      "caption": "Gundersen Lutheran Admin Services Inc vs. Joshua K. Dahl",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001568&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 40
-    },
-    {
-      "case_no": "2026SC001567",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Gundersen Lutheran Admin Services Inc",
-      "dob": "",
-      "caption": "Gundersen Lutheran Admin Services Inc vs. Brett J. Atteln",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001567&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 40
-    },
-    {
-      "case_no": "2026SC001566",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Tri-State Ambulance Inc dba Emplify Health Ambulance",
-      "dob": "",
-      "caption": "Tri-State Ambulance Inc dba Emplify Health Ambulance vs. Kellen R. Tauscher",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001566&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 40
-    },
-    {
-      "case_no": "2026SC001565",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Gundersen Lutheran Admin Services Inc",
-      "dob": "",
-      "caption": "Gundersen Lutheran Admin Services Inc vs. Mark S. Werner",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001565&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 40
-    },
-    {
-      "case_no": "2026SC001564",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Gundersen Lutheran Admin Services Inc",
-      "dob": "",
-      "caption": "Gundersen Lutheran Admin Services Inc et al vs. John A. Wesley",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001564&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 40
-    },
-    {
-      "case_no": "2026SC001563",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Tri-State Ambulance Inc dba Emplify Health Ambulance",
-      "dob": "",
-      "caption": "Tri-State Ambulance Inc dba Emplify Health Ambulance vs. Ashley Mathis",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001563&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 40
-    },
-    {
-      "case_no": "2026SC001562",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Gundersen Lutheran Admin Services Inc",
-      "dob": "",
-      "caption": "Gundersen Lutheran Admin Services Inc et al vs. Christopher Wendt",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001562&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 40
-    },
-    {
-      "case_no": "2026SC001560",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "ElevateOne Properties LLC",
-      "dob": "",
-      "caption": "ElevateOne Properties LLC vs. Duangdauon Xayaleuth",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001560&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 40
+      "property_address": "2908 YOUNGDALE AVE",
+      "mailing_address": "810 BREEZY POINT RD",
+      "property_city": "Campbell",
+      "property_state": "WI",
+      "property_zip": "",
+      "municipality": "Town Of Campbell",
+      "parcel_id": "04-01746-000",
+      "owner_of_record": "BENSON, JAMES R",
+      "address_source": "La Crosse County Public Portal (Catalis)",
+      "seller_score": 35
     },
     {
       "case_no": "2026SC001590",
@@ -901,7 +687,7 @@
       "status": "Open",
       "name": "Hanson, Janelle",
       "dob": "",
-      "caption": "Janelle Hanson vs. Coulee Region Joint Municipal Court",
+      "caption": "Coulee Region Joint Municipal Court vs. Janelle Hanson",
       "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CV000612&countyNo=32",
       "case_type": "CV",
       "lead_type": "Civil",
@@ -943,28 +729,21 @@
       "seller_score": 35
     },
     {
-      "case_no": "2026SC001557",
-      "filing_date": "2026-11-30",
+      "case_no": "2026SC001600",
+      "filing_date": "2026-12-08",
       "county": "La Crosse",
       "status": "Open",
-      "name": "Nichols, Patrick Rascher",
+      "name": "Capital One, N.A. c/o Zwicker & Associates P.C.",
       "dob": "",
-      "caption": "Patrick Rascher Nichols vs. Andrea Trane",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001557&countyNo=32",
+      "caption": "Capital One, N.A. c/o Zwicker & Associates P.C. vs. Steven K Schulz",
+      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001600&countyNo=32",
       "case_type": "SC",
       "lead_type": "Small Claims",
       "flags": [],
       "source": "Wisconsin Circuit Courts (WCCA)",
-      "property_address": "2011 MISSISSIPPI ST",
-      "mailing_address": "2402 13TH PL S",
-      "property_city": "La Crosse",
-      "property_state": "WI",
-      "property_zip": "",
-      "municipality": "City Of La Crosse",
-      "parcel_id": "17-30232-120",
-      "owner_of_record": "NICHOLS, PATRICK R",
-      "address_source": "La Crosse County Public Portal (Catalis)",
-      "seller_score": 35
+      "property_address": "",
+      "address_source": "",
+      "seller_score": 30
     },
     {
       "case_no": "2026CV000614",
@@ -1092,74 +871,6 @@
       "dob": "",
       "caption": "Roosevelt School Apartments vs. Kyle Wood",
       "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001575&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "property_address": "",
-      "address_source": "",
-      "seller_score": 30
-    },
-    {
-      "case_no": "2026CV000607",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Hafner, Matthew",
-      "dob": "1997-07",
-      "caption": "Matthew Hafner vs. Madaline Hnatio",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CV000607&countyNo=32",
-      "case_type": "CV",
-      "lead_type": "Civil",
-      "flags": [],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "property_address": "",
-      "address_source": "",
-      "seller_score": 30
-    },
-    {
-      "case_no": "2026CV000606",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Turner, Kyden",
-      "dob": "2006-10",
-      "caption": "Kyden Turner vs. Decimus Leatherberry",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CV000606&countyNo=32",
-      "case_type": "CV",
-      "lead_type": "Civil",
-      "flags": [],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "property_address": "",
-      "address_source": "",
-      "seller_score": 30
-    },
-    {
-      "case_no": "2026CV000603",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Burch, Teddy",
-      "dob": "",
-      "caption": "Voluntary Amortization of Debts of Teddy Burch",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CV000603&countyNo=32",
-      "case_type": "CV",
-      "lead_type": "Civil",
-      "flags": [],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "property_address": "",
-      "address_source": "",
-      "seller_score": 30
-    },
-    {
-      "case_no": "2026SC001556",
-      "filing_date": "2026-11-30",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Henry Avery, Tyler",
-      "dob": "",
-      "caption": "Tyler Henry Avery vs. Jason McBurnie",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001556&countyNo=32",
       "case_type": "SC",
       "lead_type": "Small Claims",
       "flags": [],
