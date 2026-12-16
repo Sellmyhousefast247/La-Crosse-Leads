@@ -3,8 +3,8 @@
   "lookback_days": 7,
   "date_from": "2026-12-09",
   "date_to": "2026-12-16",
-  "total": 29,
-  "enriched": 10,
+  "total": 31,
+  "enriched": 11,
   "records": [
     {
       "case_no": "2026CV000626",
@@ -51,6 +51,32 @@
       "owner_of_record": "WELLS FARGO BANK NA",
       "address_source": "La Crosse County Public Portal (Catalis)",
       "seller_score": 65
+    },
+    {
+      "case_no": "2026PR000211",
+      "filing_date": "2026-12-16",
+      "county": "La Crosse",
+      "status": "Open",
+      "name": "Mahlum, Beverly I.",
+      "dob": "1942-03",
+      "caption": "In the Estate of Beverly I. Mahlum",
+      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026PR000211&countyNo=32",
+      "case_type": "PR",
+      "lead_type": "Probate",
+      "flags": [
+        "Probate / estate"
+      ],
+      "source": "Wisconsin Circuit Courts (WCCA)",
+      "property_address": "1613 SAND LAKE RD",
+      "mailing_address": "1613 SAND LAKE RD",
+      "property_city": "Holmen",
+      "property_state": "WI",
+      "property_zip": "",
+      "municipality": "Village Of Holmen",
+      "parcel_id": "14-01005-000",
+      "owner_of_record": "MAHLUM, BEVERLY I",
+      "address_source": "La Crosse County Public Portal (Catalis)",
+      "seller_score": 60
     },
     {
       "case_no": "2026PR000210",
@@ -165,6 +191,23 @@
       "owner_of_record": "SAGEHORN, TARA N",
       "address_source": "La Crosse County Public Portal (Catalis)",
       "seller_score": 45
+    },
+    {
+      "case_no": "2026CV000630",
+      "filing_date": "2026-12-15",
+      "county": "La Crosse",
+      "status": "Open",
+      "name": "Ford Motor Credit Company LLC",
+      "dob": "",
+      "caption": "Ford Motor Credit Company LLC vs. Colton E Steiger",
+      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CV000630&countyNo=32",
+      "case_type": "CV",
+      "lead_type": "Civil",
+      "flags": [
+        "LLC / corporate party"
+      ],
+      "source": "Wisconsin Circuit Courts (WCCA)",
+      "seller_score": 40
     },
     {
       "case_no": "2026SC001616",
@@ -520,7 +563,7 @@
       "status": "Open",
       "name": "Hawkins Ash CPAs, LLP",
       "dob": "",
-      "caption": "Hawkins Ash CPAs, LLP vs. Aaron Schiferl et al",
+      "caption": "Hawkins Ash CPAs, LLP vs. Aaron Schiferl & Schiferl Farms Partnership",
       "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CV000628&countyNo=32",
       "case_type": "CV",
       "lead_type": "Civil",
