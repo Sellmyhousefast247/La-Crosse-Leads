@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "lookback_days": 7,
-  "date_from": "2026-12-18",
-  "date_to": "2026-12-25",
-  "total": 35,
+  "date_from": "2026-12-19",
+  "date_to": "2026-12-26",
+  "total": 32,
   "enriched": 5,
   "records": [
     {
@@ -55,24 +55,6 @@
       "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001664&countyNo=32",
       "case_type": "SC",
       "lead_type": "Small Claims",
-      "flags": [
-        "Bank plaintiff (likely foreclosure)",
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 70
-    },
-    {
-      "case_no": "2026CV000632",
-      "filing_date": "2026-12-18",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "BANK OF LUXEMBURG",
-      "dob": "",
-      "caption": "BANK OF LUXEMBURG vs. INTEGRITY FITNESS LLC et al",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026CV000632&countyNo=32",
-      "case_type": "CV",
-      "lead_type": "Foreclosure",
       "flags": [
         "Bank plaintiff (likely foreclosure)",
         "LLC / corporate party"
@@ -401,40 +383,6 @@
       "dob": "",
       "caption": "Snap-on Credit LLC c/o Markoff Law LLC vs. Will Lawrence",
       "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001663&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 40
-    },
-    {
-      "case_no": "2026SC001665",
-      "filing_date": "2026-12-18",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Tri-State  Ambulance Inc dba Emplify Health Ambulance",
-      "dob": "",
-      "caption": "Tri-State  Ambulance Inc dba Emplify Health Ambulance vs. Kelly Fife",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001665&countyNo=32",
-      "case_type": "SC",
-      "lead_type": "Small Claims",
-      "flags": [
-        "LLC / corporate party"
-      ],
-      "source": "Wisconsin Circuit Courts (WCCA)",
-      "seller_score": 40
-    },
-    {
-      "case_no": "2026SC001641",
-      "filing_date": "2026-12-18",
-      "county": "La Crosse",
-      "status": "Open",
-      "name": "Double Tap Real Estate LLC",
-      "dob": "",
-      "caption": "Double Tap Real Estate LLC vs. Max Wyatt",
-      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001641&countyNo=32",
       "case_type": "SC",
       "lead_type": "Small Claims",
       "flags": [
