@@ -1,11 +1,49 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "lookback_days": 7,
-  "date_from": "2026-12-24",
-  "date_to": "2026-12-31",
-  "total": 35,
-  "enriched": 2,
+  "date_from": "2026-12-25",
+  "date_to": "2027-01-01",
+  "total": 38,
+  "enriched": 1,
   "records": [
+    {
+      "case_no": "2026SC001713",
+      "filing_date": "2026-12-30",
+      "county": "La Crosse",
+      "status": "Open",
+      "name": "First Electronic Bank c/o Markoff Law LLC",
+      "dob": "",
+      "caption": "First Electronic Bank c/o Markoff Law LLC vs. Derek Irlbeck",
+      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001713&countyNo=32",
+      "case_type": "SC",
+      "lead_type": "Small Claims",
+      "flags": [
+        "Bank plaintiff (likely foreclosure)",
+        "LLC / corporate party"
+      ],
+      "source": "Wisconsin Circuit Courts (WCCA)",
+      "seller_score": 70
+    },
+    {
+      "case_no": "2026SC001712",
+      "filing_date": "2026-12-30",
+      "county": "La Crosse",
+      "status": "Open",
+      "name": "Opportunity Financial, LLC c/o Markoff Law LLC",
+      "dob": "",
+      "caption": "Opportunity Financial, LLC c/o Markoff Law LLC vs. Timothy Brown",
+      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001712&countyNo=32",
+      "case_type": "SC",
+      "lead_type": "Small Claims",
+      "flags": [
+        "Bank plaintiff (likely foreclosure)",
+        "LLC / corporate party"
+      ],
+      "source": "Wisconsin Circuit Courts (WCCA)",
+      "property_address": "",
+      "address_source": "",
+      "seller_score": 70
+    },
     {
       "case_no": "2026CV000651",
       "filing_date": "2026-12-29",
@@ -22,16 +60,9 @@
         "LLC / corporate party"
       ],
       "source": "Wisconsin Circuit Courts (WCCA)",
-      "property_address": "W8119 COUNTY ROAD Z",
-      "mailing_address": "3611 HARBOR BLVD S STE 100",
-      "property_city": "Onalaska",
-      "property_state": "WI",
-      "property_zip": "",
-      "municipality": "Town Of Onalaska",
-      "parcel_id": "10-01577-036",
-      "owner_of_record": "LAND HOME FINANCIAL SERVICES INC",
-      "address_source": "La Crosse County Public Portal (Catalis)",
-      "seller_score": 75
+      "property_address": "",
+      "address_source": "",
+      "seller_score": 70
     },
     {
       "case_no": "2026CV000645",
@@ -85,14 +116,14 @@
         "Probate / estate"
       ],
       "source": "Wisconsin Circuit Courts (WCCA)",
-      "property_address": "913 OAK AVE N",
-      "mailing_address": "913 OAK AVE N",
-      "property_city": "Onalaska",
+      "property_address": "404 TILSON ST N",
+      "mailing_address": "N6730 EGGENS COULEE RD",
+      "property_city": "West Salem",
       "property_state": "WI",
       "property_zip": "",
-      "municipality": "City Of Onalaska",
-      "parcel_id": "18-05001-000",
-      "owner_of_record": "OLSON, JAMES N",
+      "municipality": "Village Of West Salem",
+      "parcel_id": "16-00915-000",
+      "owner_of_record": "OLSON IRREVOCABLE LIVING TRUST, JAMES D",
       "address_source": "La Crosse County Public Portal (Catalis)",
       "seller_score": 60
     },
@@ -133,6 +164,23 @@
       "property_address": "",
       "address_source": "",
       "seller_score": 55
+    },
+    {
+      "case_no": "2026SC001711",
+      "filing_date": "2026-12-30",
+      "county": "La Crosse",
+      "status": "Open",
+      "name": "CETERIS PORTFOLIO SERVICES LLC",
+      "dob": "",
+      "caption": "CETERIS PORTFOLIO SERVICES LLC vs. MELANIE WENTZ",
+      "url": "https://wcca.wicourts.gov/caseDetail.html?caseNo=2026SC001711&countyNo=32",
+      "case_type": "SC",
+      "lead_type": "Small Claims",
+      "flags": [
+        "LLC / corporate party"
+      ],
+      "source": "Wisconsin Circuit Courts (WCCA)",
+      "seller_score": 40
     },
     {
       "case_no": "2026SC001709",
